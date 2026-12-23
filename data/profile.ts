@@ -145,7 +145,7 @@ export const profile: ProfileData = {
     highlights: [
       { label: "Location", value: "Pune, Maharashtra, India" },
       { label: "Experience", value: "10+ months" },
-      { label: "Primary Stack", value: "Next.js · NestJS · SQL" },
+      { label: "Primary Stack", value: "React.js · Next.js · NodeJS · NestJS · SQL" },
       { label: "Problem Solving", value: "180+ LeetCode solved" },
     ],
   },
