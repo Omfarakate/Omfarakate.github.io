@@ -41,6 +41,7 @@ pipeline {
         // Apply manifests with the freshly built image tag for a clean rolling update
         sh "sed 's|${IMAGE_NAME}:1.0|${IMAGE_NAME}:${IMAGE_TAG}|g' k8s/deployment.yaml | kubectl apply -f -"
         sh 'kubectl apply -f k8s/service.yaml'
+        sh 'kubectl apply -f k8s/ingress.yaml'
         sh "kubectl rollout status deployment/${DEPLOYMENT} --timeout=120s"
       }
     }

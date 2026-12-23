@@ -1,0 +1,17 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: omportfolio-ingress
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: omportfolio.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: omportfolio-service
+                port:
+                  number: 3000
