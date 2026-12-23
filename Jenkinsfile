@@ -18,6 +18,7 @@ pipeline {
     stage('Install & Verify') {
       steps {
         sh 'npm ci'
+        sh 'npx next typegen'
         sh 'npm run lint'
         sh 'npx tsc --noEmit'
       }
