@@ -111,7 +111,7 @@ export const profile: ProfileData = {
   location: "Pune, Maharashtra, India",
   tagline:
     "I build SaaS and AI-powered applications with scalable, secure backends.",
-  siteUrl: "[YOUR SITE URL]",
+  siteUrl: "https://omfarakate.github.io",
   email: "omfarkate7515@gmail.com",
   phone: "(+91) 9156461153",
   phoneHref: "tel:+919156461153",

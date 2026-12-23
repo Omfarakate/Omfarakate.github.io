@@ -1,6 +1,7 @@
 import { ImageResponse } from "next/og";
 import { profile } from "@/data/profile";
 
+export const dynamic = "force-static";
 export const alt = `${profile.name} — ${profile.title}`;
 export const size = {
   width: 1200,

@@ -1,10 +1,16 @@
 import type { NextConfig } from "next";
 
+const isGitHubPages = process.env.GITHUB_PAGES === "true";
+
 const nextConfig: NextConfig = {
-  /* config options here */
-  output: "standalone",
-  cacheComponents: true,
-  partialPrefetching: true,
+  output: isGitHubPages ? "export" : "standalone",
+  ...(isGitHubPages
+    ? {
+        images: {
+          unoptimized: true,
+        },
+      }
+    : {}),
   reactCompiler: true,
   turbopack: {
     rules: {
