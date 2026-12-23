@@ -1,0 +1,20 @@
+# Dependencies & build output
+node_modules
+.next
+out
+
+# VCS & local env
+.git
+.gitignore
+.env
+.env.*
+
+# DevOps & editor files not needed inside the app image
+k8s
+Jenkinsfile
+Dockerfile
+.dockerignore
+README.md
+AGENTS.md
+*.log
+
