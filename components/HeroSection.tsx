@@ -1,4 +1,4 @@
-import { ArrowDownRight, Download, Layers, Lock, Terminal } from "lucide-react";
+import { ArrowDownRight, Download /*, Layers, Lock, Terminal */ } from "lucide-react";
 import { isConfiguredUrl, profile } from "@/data/profile";
 import { GitHubIcon, LinkedInIcon } from "./Icons";
 import { HeroReveal } from "./MotionPrimitives";
@@ -107,7 +107,7 @@ export function HeroSection() {
             </HeroReveal>
           </div>
 
-          <HeroReveal delay={0.22} className="lg:col-span-5">
+          {/* <HeroReveal delay={0.22} className="lg:col-span-5">
             <div className="rounded-2xl border border-line bg-surface p-6 shadow-sm sm:p-7 xl:p-8">
               <div className="flex items-center justify-between border-b border-line pb-4">
                 <span className="font-mono text-xs font-medium text-subtle">
@@ -183,7 +183,7 @@ export function HeroSection() {
                 </div>
               </div>
             </div>
-          </HeroReveal>
+          </HeroReveal> */}
         </div>
       </div>
     </section>

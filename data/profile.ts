@@ -110,7 +110,7 @@ export const profile: ProfileData = {
   title: "Software Engineer",
   location: "Pune, Maharashtra, India",
   tagline:
-    "I build SaaS and AI-powered applications with scalable, secure backends.",
+    "Software Engineer shipping full-stack SaaS and AI products — built for real users, fast queries, and reliable deploys.",
   siteUrl: "https://omfarakate.github.io",
   email: "omfarkate7515@gmail.com",
   phone: "(+91) 9156461153",
@@ -124,7 +124,7 @@ export const profile: ProfileData = {
   seo: {
     title: "Om Farakate — Software Engineer",
     description:
-      "Software Engineer with 10+ months of experience building production SaaS and AI-powered applications using Next.js, NestJS, and SQL. Experienced in designing scalable, secure backend systems, with hands-on exposure to OpenAI, Docker, Kubernetes, and Redis.",
+      "Full-stack Software Engineer owning features end-to-end across Next.js, NestJS, SQL, Redis, and Docker — shipping production SaaS platforms for 1,000+ users, multi-tenant RBAC systems, and AI-integrated tools.",
   },
 
   nav: [
@@ -139,13 +139,13 @@ export const profile: ProfileData = {
 
   about: {
     paragraphs: [
-      "Hi, I'm Om Farakate, a Software Engineer with 10+ months of experience building production SaaS and AI-powered applications using Next.js, NestJS, and SQL.",
-      "I'm experienced in designing scalable, secure backend systems, with hands-on exposure to OpenAI, Docker, Kubernetes, and Redis. I enjoy turning ideas into reliable products people can actually use.",
+      "I'm a full-stack engineer who loves owning a feature all the way through — from the UI a user clicks, to the RBAC guard that protects it, to the Docker container and pipeline that ship it.",
+      "In production, I've worked on SaaS platforms for 1,000+ users, dynamic systems spanning 20+ products, and AI-integrated tools. When I'm not shipping product work, I'm sharpening fundamentals with DSA and exploring better ways to scale backend systems.",
     ],
     highlights: [
       { label: "Location", value: "Pune, Maharashtra, India" },
       { label: "Experience", value: "10+ months" },
-      { label: "Primary Stack", value: "React.js · Next.js · NodeJS · NestJS · SQL" },
+      { label: "Primary Stack", value: "React.js · Next.js · Node.js · NestJS · SQL" },
       { label: "Problem Solving", value: "180+ LeetCode solved" },
     ],
   },
@@ -158,11 +158,13 @@ export const profile: ProfileData = {
         "Designing secure, maintainable APIs and service architectures built to scale.",
       skills: [
         "NestJS",
-        "Express.js",
+        "Node.js",
         "REST APIs",
-        "JWT",
-        "Role-based access control",
-        "Microservice architecture",
+        "WebSockets",
+        "OIDC / Keycloak",
+        "RBAC",
+        "Prisma & SQL",
+        "Redis",
       ],
     },
     {
@@ -170,7 +172,7 @@ export const profile: ProfileData = {
       icon: "frontend",
       summary:
         "Building responsive, type-safe interfaces paired cleanly with backend systems.",
-      skills: ["Next.js", "React.js", "TypeScript"],
+      skills: ["Next.js", "React.js", "TypeScript", "React Native (Expo)"],
     },
     {
       title: "Cloud and AI",
@@ -181,8 +183,7 @@ export const profile: ProfileData = {
         "Docker",
         "Kubernetes",
         "AWS",
-        "Jenkins",
-        "CI/CD",
+        "Jenkins (CI/CD)",
         "OpenAI API",
         "Vercel AI SDK",
       ],
@@ -203,9 +204,9 @@ export const profile: ProfileData = {
         "Added syntax highlighting and in-browser code execution for 20+ programming languages.",
         "Integrated an AI assistant into group chat: users type @AI with a prompt to improve code or debug project errors.",
         "Built a shared whiteboard for solving DSA problems and sketching system architecture as a team, alongside real-time group chat.",
-        "Containerized the application with Docker.",
+        "Containerized the application with Docker for consistent local-to-cloud deployments.",
       ],
-      tech: ["React", "NestJS", "WebSocket", "Docker"],
+      tech: ["React", "NestJS", "TypeScript", "WebSocket", "Docker"],
       demoUrl: "https://synclab-x6i4.onrender.com/",
       codeUrl: "https://github.com/Omfarakate/SyncLab",
       notes: {
@@ -249,8 +250,8 @@ export const profile: ProfileData = {
         "Multi-tenant construction management platform spanning a NestJS 12 API, Next.js 16 web portal, and Expo mobile app.",
       highlights: [
         "Designed and implemented a multi-tenant construction management platform spanning a NestJS 12 / Prisma / MySQL backend, a Next.js 16 Turborepo web admin portal, and an Expo (React Native) mobile app.",
-        "Engineered a BFF authentication & same-origin API relay architecture in Next.js 16 that keeps Keycloak OIDC tokens strictly in HttpOnly cookies, blocks SSRF/path-traversal via Base64-validated relay paths, and supports transparent token refresh.",
-        "Built a resilient OIDC + RBAC authorization pipeline in NestJS combining Keycloak introspection, local RS256 JWKS signature + /userinfo verification, Redis-cached group capability lookups, and automated Keycloak user/group/client-role synchronization.",
+        "Engineered a BFF authentication & same-origin API relay architecture in Next.js 16 that keeps Keycloak OIDC tokens strictly in HttpOnly cookies, blocks SSRF and path traversal by decoding and strictly validating Base64-encoded relay paths, and supports transparent token refresh.",
+        "Built a resilient OIDC + RBAC authorization pipeline in NestJS using Keycloak introspection with local RS256 JWKS + /userinfo fallback, Redis-cached permissions, and automated user/group/role sync.",
         "Structured a multi-company access model (UserGroupCompany) supporting per-company roles, audit login history, OTP password recovery, and mirrored backend (@RequireCapability) + frontend (CapabilityGuard) permission enforcement.",
       ],
       tech: [
@@ -275,7 +276,7 @@ export const profile: ProfileData = {
           {
             title: "BFF Auth & Hardened Same-Origin Relay",
             detail:
-              "Next.js route handlers proxy login/logout/session calls to NestJS and store OIDC access and refresh tokens exclusively in HttpOnly, SameSite=Lax cookies. A Base64-encoded /relay-api endpoint validates paths against traversal/SSRF before forwarding requests with Bearer headers.",
+              "Next.js route handlers proxy login/logout/session calls to NestJS and store OIDC access and refresh tokens exclusively in HttpOnly, SameSite=Lax cookies. The /relay-api endpoint decodes Base64-encoded paths and strictly validates them against traversal and SSRF before forwarding requests with Bearer headers.",
           },
           {
             title: "Resilient Keycloak Verification",
@@ -306,12 +307,12 @@ export const profile: ProfileData = {
       role: "Software Engineer",
       company: "Hidden Brains Infotech",
       locationType: "On-site",
-      period: "Feb. 2026 - Present",
+      period: "Feb 2026 – Present",
       highlights: [
-        "Built and shipped 2+ full-stack features for a production SaaS application using MERN, Next.js, and NestJS, supporting 1,000+ active users.",
+        "Built and shipped end-to-end features for a production SaaS platform serving 1,000+ active users using Next.js, NestJS, React, and MongoDB.",
         "Designed and implemented 30+ RESTful API endpoints with JWT authentication and role-based access control, optimizing database queries to cut average response time by 36%.",
         "Architected a URL shortener service with base62-encoded short endpoints and database indexing for fast lookups; deployed behind a load balancer with horizontal scaling to handle high-traffic redirects.",
-        "Implemented a custom field feature in a CRM platform serving as the central hub for 20+ products, letting users dynamically create input fields in any form, module, and section without code changes.",
+        "Built a dynamic custom-field engine for a CRM powering 20+ products, letting teams add fields to any form, module, or section with zero code changes.",
       ],
     },
   ],
@@ -322,12 +323,12 @@ export const profile: ProfileData = {
     degrees: [
       {
         degree: "Bachelor of Technology in Computer Engineering",
-        period: "2022 - 2026",
+        period: "2022 – 2026",
         score: "7.81/10",
       },
       {
-        degree: "Bachelor of Technology in Data Science",
-        period: "2023 - 2026",
+        degree: "Honours Degree in Data Science.",
+        period: "2023 – 2026",
         score: "8.10/10",
       },
     ],
@@ -340,45 +341,60 @@ export const profile: ProfileData = {
     },
     {
       category: "Frameworks & Libraries",
-      items: ["Next.js", "NestJS", "Express.js", "React.js", "Node.js"],
+      items: [
+        "Next.js",
+        "NestJS",
+        "Express.js",
+        "React.js",
+        "Node.js",
+        "Expo / React Native",
+      ],
     },
     {
-      category: "Databases",
+      category: "Backend & Architecture",
+      items: [
+        "REST APIs",
+        "WebSockets",
+        "Microservice Architecture",
+        "Keycloak",
+        "OIDC / RBAC",
+        "Prisma",
+      ],
+    },
+    {
+      category: "Databases & Caching",
       items: ["MongoDB", "MySQL", "Redis", "Pinecone"],
     },
     {
       category: "Cloud & DevOps",
+      items: ["Docker", "Kubernetes", "Jenkins", "AWS", "CI/CD"],
+    },
+    {
+      category: "AI & Developer Tools",
       items: [
-        "Docker",
-        "Kubernetes",
-        "Jenkins",
-        "AWS",
-        "Microservice Architecture",
-        "REST APIs",
-        "CI/CD",
+        "OpenAI API",
+        "Vercel AI SDK",
+        "Git",
+        "GitHub",
+        "GitLab",
+        "Turborepo",
+        "Postman",
+        "Power BI",
       ],
-    },
-    {
-      category: "AI",
-      items: ["OpenAI API", "Vercel AI SDK"],
-    },
-    {
-      category: "Tools",
-      items: ["Git", "GitHub", "Postman", "VS Code", "Cursor", "Power BI"],
     },
   ],
 
   achievement: {
     title: "180+ LeetCode problems solved",
     detail:
-      "Solved 180+ problems on LeetCode with a strong foundation in data structures and algorithms; maintained the Consistency Badge.",
+      "Consistent practice in data structures and algorithms across core problem-solving patterns, earning the LeetCode Consistency Badge.",
     badge: "Consistency Badge",
   },
 
   contact: {
     heading: "Get in touch",
     description:
-      "Based in Pune, Maharashtra, India. Reach out directly via email, phone, GitHub, or LinkedIn.",
+      "Based in Pune, Maharashtra, India. Open to full-stack and backend engineering roles, collaborations, and interesting technical problems.",
   },
 };
 
