@@ -95,6 +95,7 @@ export interface ProfileData {
   contact: {
     heading: string;
     description: string;
+    web3formsAccessKey?: string;
   };
 }
 
@@ -395,6 +396,11 @@ export const profile: ProfileData = {
     heading: "Get in touch",
     description:
       "Based in Pune, Maharashtra, India. Open to full-stack and backend engineering roles, collaborations, and interesting technical problems.",
+    /**
+     * Public Web3Forms access key (free at https://web3forms.com — register with your email).
+     * Safe to expose in client code; or leave empty and set NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY at build time.
+     */
+    web3formsAccessKey: "5df0000f-7795-4bef-82bb-d6c036099462",
   },
 };
 
